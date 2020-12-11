@@ -6,4 +6,6 @@ For customizing the simulator we recommend to follow these steps:
 4. Change and add the robot functions in the robot module as needed.
 5. Change the robot setup and map setup.
 
+For more information about how Pygame works, you can click [here](https://www.pygame.org/docs/).
+
 
