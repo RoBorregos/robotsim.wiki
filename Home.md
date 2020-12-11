@@ -1,7 +1,7 @@
 # robotSim
 ## Welcome to the robotSim wiki!
 
-This project is a customizable Map Navigator Simulator made in python, using Pygame.
+This project is a customizable Map Navigator Simulator made in python, using [Pygame](https://www.pygame.org/).
 
 Some features include:
 * Map structure
