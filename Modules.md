@@ -9,3 +9,6 @@ This module saves the state of the robot simulated, such as size, position, and 
 It also has some basic functions to change its state, such as:
 * set_position: sets the position and orientation of the robot in the map
 * move / rotate functions: makes the robot change its position and orientation state, as well as displaying the movement animation.
+
+## Further improvements and implementations
+[Pygame 2.0](https://github.com/pygame/pygame/tree/2.0.0) has been released, so updates must be implemented for next developments.
